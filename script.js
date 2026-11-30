@@ -1,6 +1,6 @@
 (() => {
   const FRAME_COUNT = 149;
-  const FOLDER_PATH = './smooth_video_with_natural_motion_f3b8065b_1080p-ezgif-split';
+  const FOLDER_PATH = './compressedImages';
   const LERP_FACTOR = 0.085; // Inertia damping factor for ultra-smooth scrubbing
 
   const canvas = document.getElementById('animation-canvas');
