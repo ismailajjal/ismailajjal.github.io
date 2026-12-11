@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ismail Ajjal — Data Science & AI Portfolio</title>
+  <title>Ismail Ajjal — Data Science &amp; AI Portfolio</title>
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,16 +11,16 @@
 </head>
 <body>
 
-  <!-- Background Video Canvas Scroll Animation -->
+  <!-- Animation Canvas Vidéo au Scroll en Arrière-Plan -->
   <div class="canvas-background">
     <canvas id="animation-canvas"></canvas>
     <div class="canvas-overlay"></div>
   </div>
 
-  <!-- Page Content Overlaid on Scroll Animation -->
+  <!-- Contenu Principal Superposé -->
   <div class="page-wrapper">
 
-    <!-- Navigation Header -->
+    <!-- Barre de Navigation -->
     <header class="navbar">
       <div class="nav-container">
         <a href="#home" class="nav-brand">
@@ -29,27 +29,32 @@
         </a>
 
         <nav class="nav-menu" id="nav-menu">
-          <a href="#home" class="nav-link active">Home</a>
-          <a href="#about" class="nav-link">About</a>
-          <a href="#skills" class="nav-link">Skills</a>
-          <a href="#projects" class="nav-link">Projects</a>
-          <a href="#process" class="nav-link">Pipeline</a>
-          <a href="#background" class="nav-link">Experience</a>
-          <a href="#contact" class="nav-link">Contact</a>
+          <a href="#home" class="nav-link active" data-i18n="nav_home">Accueil</a>
+          <a href="#about" class="nav-link" data-i18n="nav_about">À propos</a>
+          <a href="#skills" class="nav-link" data-i18n="nav_skills">Compétences</a>
+          <a href="#projects" class="nav-link" data-i18n="nav_projects">Projets</a>
+          <a href="#background" class="nav-link" data-i18n="nav_background">Parcours</a>
+          <a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a>
         </nav>
 
         <div class="nav-actions">
-          <a href="CV_Ismail_Ajjal.pdf" download class="btn btn-outline btn-sm cv-btn">
+          <!-- Sélecteur de Langue FR / EN -->
+          <div class="lang-switcher" role="group" aria-label="Changer de langue">
+            <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+            <button type="button" class="lang-btn" data-lang="en">EN</button>
+          </div>
+
+          <a href="CV_AJJAL_Ismail.pdf" download class="btn btn-outline btn-sm cv-btn">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="7 10 12 15 17 10"/>
               <line x1="12" y1="15" x2="12" y2="3"/>
             </svg>
-            <span>Download CV</span>
+            <span data-i18n="btn_cv">Télécharger CV</span>
           </a>
 
-          <!-- Mobile Hamburger Button -->
-          <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <!-- Bouton Menu Mobile -->
+          <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Menu" aria-expanded="false">
             <span class="bar"></span>
             <span class="bar"></span>
             <span class="bar"></span>
@@ -58,37 +63,37 @@
       </div>
     </header>
 
-    <!-- Main Content Container -->
+    <!-- Conteneur Principal -->
     <main class="main-content">
 
-      <!-- 1. HERO SECTION (Centered portrait framed by left & right columns) -->
+      <!-- 1. SECTION HERO -->
       <section id="home" class="hero-section">
         <div class="hero-left">
           <div class="status-pill">
             <span class="status-dot"></span>
-            Data Science &amp; AI
+            <span data-i18n="hero_role">Stage PFE • Février 2027</span>
           </div>
 
-          <h1 class="hero-title">
-            Turning raw data<br>
-            into <span class="gradient-text">intelligent</span><br>
-            AI solutions.
+          <h1 class="hero-title" data-i18n="hero_title">
+            Transformer les données<br>
+            en solutions <span class="gradient-text">d'IA</span><br>
+            intelligentes.
           </h1>
 
-          <p class="hero-subtitle">
-            I'm Ismail Ajjal, a Master's student in Advanced Machine Learning &amp; Applications (MLAA), specializing in ML & DL, NLP (RAG/NER), and scalable Big Data pipelines. Seeking a <strong>PFE Internship starting February 2027</strong>.
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Je conçois des pipelines de données, des modèles prédictifs et des systèmes d'IA générative orientés production — de l'exploration jusqu'au déploiement.
           </p>
 
           <div class="hero-cta-group">
             <a href="#projects" class="btn btn-primary">
-              View My Work
+              <span data-i18n="hero_cta_projects">Voir mes projets</span>
               <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                 <line x1="5" y1="12" x2="19" y2="12"/>
                 <polyline points="12 5 19 12 12 19"/>
               </svg>
             </a>
             <a href="#contact" class="btn btn-glass">
-              Let's Talk
+              <span data-i18n="hero_cta_contact">Me contacter</span>
               <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
               </svg>
@@ -111,7 +116,7 @@
                 <path d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6l.02 2.44.04 2.45.56-.02c.41 0 .63-.07.83-.26.24-.24.26-.36.26-2.2 0-1.91-.02-1.96-.29-2.18zM0 4.94v14.12h24V4.94H0zM8.56 15.3c-.44.58-1.06.77-2.53.77H4.71V8.53h1.4c1.67 0 2.16.18 2.6.9.27.43.29.6.32 2.57.05 2.23-.02 2.73-.47 3.3zm5.09-5.47h-2.47v1.77h1.52v1.28l-.72.04-.75.03v1.77l1.22.03 1.2.04v1.28h-1.6c-1.53 0-1.6-.01-1.87-.3l-.3-.28v-3.16c0-3.02.01-3.18.25-3.48.23-.31.25-.31 1.88-.31h1.64v1.3zm4.68 5.45c-.17.43-.64.79-1 .79-.18 0-.45-.15-.67-.39-.32-.32-.45-.63-.82-2.08l-.9-3.39-.45-1.67h.76c.4 0 .75.02.75.05 0 .06 1.16 4.54 1.26 4.83.04.15.32-.7.73-2.3l.66-2.52.74-.04c.4-.02.73 0 .73.04 0 .14-1.67 6.38-1.8 6.68z"/>
               </svg>
             </a>
-            <a href="mailto:ismailajjal2004@gmail.com" class="social-circle" aria-label="Email">
+            <a href="mailto:ismailajjal@usmba.ac.ma" class="social-circle" aria-label="Email">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
                 <polyline points="22,6 12,13 2,6"/>
@@ -129,8 +134,8 @@
               </svg>
             </div>
             <div class="badge-text">
-              <span class="badge-val">Master 2</span>
-              <span class="badge-lbl">ML &amp; AI (FSDM Fès)</span>
+              <span class="badge-val">Master MLAA</span>
+              <span class="badge-lbl" data-i18n="badge_1_lbl">FSDM Fès (2025 – Présent)</span>
             </div>
           </div>
 
@@ -143,51 +148,41 @@
               </svg>
             </div>
             <div class="badge-text">
-              <span class="badge-val">12+</span>
-              <span class="badge-lbl">AI &amp; Big Data Projects</span>
+              <span class="badge-val">15+</span>
+              <span class="badge-lbl" data-i18n="badge_2_lbl">Projets IA, NLP &amp; Big Data</span>
             </div>
           </div>
-
-<!--          <div class="floating-badge badge-3">-->
-<!--            <div class="badge-icon">-->
-<!--              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">-->
-<!--                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>-->
-<!--              </svg>-->
-<!--            </div>-->
-<!--            <div class="badge-text">-->
-<!--              <span class="badge-val">95.3%</span>-->
-<!--              <span class="badge-lbl">Peak NER Macro F1-Score</span>-->
-<!--            </div>-->
-<!--          </div>-->
 
           <div class="hero-code-pill">
             <span class="code-tag">&lt;/&gt;</span>
             <div class="pill-items">
-              <span>Deep Learning</span>
+              <span>Machine Learning</span>
               <span class="dot-separator">•</span>
               <span>NLP &amp; RAG</span>
               <span class="dot-separator">•</span>
-              <span>Data Engineering</span>
+              <span>Cloud</span>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 2. ABOUT & EXPERTISE SECTION (Split Layout: Center Window stays open for your face!) -->
+      <!-- 2. À PROPOS & COMPÉTENCES TECHNIQUES PAR CATÉGORIES -->
       <section id="about" class="split-frame-section">
-        <!-- About Me Card (Left) -->
+        <!-- Carte À Propos (Gauche) -->
         <div class="glass-card about-card">
-          <div class="section-badge">
-            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
-              <circle cx="12" cy="7" r="4"/>
-            </svg>
-            About Me
-          </div>
+          <div>
+            <div class="section-badge">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+              <span data-i18n="about_badge">À propos de moi</span>
+            </div>
 
-          <p class="card-desc">
-            Currently pursuing a Master's in <strong>Machine Learning Avancé et Application</strong> at FSDM Fès, following a Bachelor's in Data Engineering &amp; Software Development. I build end-to-end AI systems, from Arabic Legal RAG/NER engines to distributed Spark &amp; Delta Lake pipelines.
-          </p>
+            <p class="card-desc" data-i18n="about_desc">
+              Après une Licence en Ingénierie de Données et Développement Logiciel, je me spécialise en <strong>Master Machine Learning Avancé et Application (MLAA)</strong> à la FSDM Fès. Mon parcours allie ingénierie des données, modélisation statistique et conception d'applications intelligentes.
+            </p>
+          </div>
 
           <div class="info-grid">
             <div class="info-item">
@@ -198,7 +193,7 @@
                 </svg>
               </div>
               <div class="info-text">
-                <span class="info-label">Name</span>
+                <span class="info-label" data-i18n="info_name_lbl">Nom</span>
                 <span class="info-val">Ismail Ajjal</span>
               </div>
             </div>
@@ -211,8 +206,8 @@
                 </svg>
               </div>
               <div class="info-text">
-                <span class="info-label">Location</span>
-                <span class="info-val">Fès / Al Hoceima, MA</span>
+                <span class="info-label" data-i18n="info_loc_lbl">Localisation</span>
+                <span class="info-val" data-i18n="info_loc_val">Al Hoceima / Fès, Maroc</span>
               </div>
             </div>
 
@@ -224,8 +219,8 @@
                 </svg>
               </div>
               <div class="info-text">
-                <span class="info-label">Email</span>
-                <span class="info-val">ismailajjal2004@gmail.com</span>
+                <span class="info-label" data-i18n="info_email_lbl">E-mail</span>
+                <span class="info-val">ismailajjal@usmba.ac.ma</span>
               </div>
             </div>
 
@@ -237,17 +232,17 @@
                 </svg>
               </div>
               <div class="info-text">
-                <span class="info-label">PFE Internship</span>
+                <span class="info-label" data-i18n="info_avail_lbl">Disponibilité PFE</span>
                 <span class="info-val availability-val">
                   <span class="status-dot"></span>
-                  Feb 2027
+                  <span data-i18n="info_avail_val">Février 2027</span>
                 </span>
               </div>
             </div>
           </div>
 
           <a href="#contact" class="btn btn-outline btn-sm">
-            Discuss PFE Opportunity
+            <span data-i18n="about_cta">Discuter d'un stage PFE</span>
             <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
               <line x1="5" y1="12" x2="19" y2="12"/>
               <polyline points="12 5 19 12 12 19"/>
@@ -255,81 +250,97 @@
           </a>
         </div>
 
-        <!-- Center Window Spacer (Reveals your portrait during scroll) -->
+        <!-- Espace Central Transparent (Visage visible au scroll) -->
         <div class="portrait-window" aria-hidden="true"></div>
 
-        <!-- My Expertise Card (Right) -->
+        <!-- Carte Compétences Techniques par Catégories (Droite) -->
         <div id="skills" class="glass-card expertise-card">
           <div class="section-badge">
             <span class="badge-symbol">&lt;/&gt;</span>
-            Technical Stack
+            <span data-i18n="skills_badge">Compétences Techniques</span>
           </div>
 
-          <div class="skills-list">
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Python / PyTorch / TensorFlow</span>
-                <span class="skill-pct">95%</span>
-              </div>
-              <div class="skill-track">
-                <div class="skill-fill" style="width: 95%;"></div>
-              </div>
-            </div>
-
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">NLP, LLMs &amp; RAG (NLTK, NER)</span>
-                <span class="skill-pct">90%</span>
-              </div>
-              <div class="skill-track">
-                <div class="skill-fill" style="width: 90%;"></div>
+          <div class="skills-categories-grid">
+            <div class="skill-cat-box">
+              <span class="skill-cat-title" data-i18n="sk_cat_1">Langages</span>
+              <div class="skill-chips">
+                <span class="skill-chip">Python</span>
+                <span class="skill-chip">SQL</span>
+                <span class="skill-chip">Java</span>
+                <span class="skill-chip">Scala</span>
+                <span class="skill-chip">JavaScript</span>
               </div>
             </div>
 
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">Spark, Delta Lake, Airflow, AWS</span>
-                <span class="skill-pct">85%</span>
-              </div>
-              <div class="skill-track">
-                <div class="skill-fill" style="width: 85%;"></div>
-              </div>
-            </div>
-
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">SQL Server, SSIS/SSAS, Power BI</span>
-                <span class="skill-pct">88%</span>
-              </div>
-              <div class="skill-track">
-                <div class="skill-fill" style="width: 88%;"></div>
+            <div class="skill-cat-box">
+              <span class="skill-cat-title" data-i18n="sk_cat_2">ML / Deep Learning</span>
+              <div class="skill-chips">
+                <span class="skill-chip">Scikit-learn</span>
+                <span class="skill-chip">PyTorch</span>
+                <span class="skill-chip">TensorFlow</span>
+                <span class="skill-chip">Keras</span>
+                <span class="skill-chip">Spark MLlib</span>
               </div>
             </div>
 
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">MySQL, MongoDB, Neo4j Graph</span>
-                <span class="skill-pct">82%</span>
-              </div>
-              <div class="skill-track">
-                <div class="skill-fill" style="width: 82%;"></div>
+            <div class="skill-cat-box">
+              <span class="skill-cat-title" data-i18n="sk_cat_3">NLP / GenAI</span>
+              <div class="skill-chips">
+                <span class="skill-chip">NLTK</span>
+                <span class="skill-chip">TF-IDF</span>
+                <span class="skill-chip">NER</span>
+                <span class="skill-chip">Embeddings</span>
+                <span class="skill-chip">RAG</span>
+                <span class="skill-chip">LangChain</span>
+                <span class="skill-chip">Ollama</span>
+                <span class="skill-chip">ChromaDB</span>
               </div>
             </div>
 
-            <div class="skill-item">
-              <div class="skill-header">
-                <span class="skill-name">FastAPI, Django, React.js, Docker</span>
-                <span class="skill-pct">84%</span>
+            <div class="skill-cat-box">
+              <span class="skill-cat-title" data-i18n="sk_cat_4">Big Data &amp; Data Science</span>
+              <div class="skill-chips">
+                <span class="skill-chip">Spark</span>
+                <span class="skill-chip">Delta Lake</span>
+                <span class="skill-chip">Airflow</span>
+                <span class="skill-chip">AWS S3</span>
+                <span class="skill-chip">ETL</span>
+                <span class="skill-chip">Pandas</span>
+                <span class="skill-chip">NumPy</span>
+                <span class="skill-chip">EDA</span>
               </div>
-              <div class="skill-track">
-                <div class="skill-fill" style="width: 84%;"></div>
+            </div>
+
+            <div class="skill-cat-box">
+              <span class="skill-cat-title" data-i18n="sk_cat_5">Bases de données</span>
+              <div class="skill-chips">
+                <span class="skill-chip">MySQL</span>
+                <span class="skill-chip">SQL Server</span>
+                <span class="skill-chip">MongoDB</span>
+                <span class="skill-chip">Neo4j</span>
+              </div>
+            </div>
+
+            <div class="skill-cat-box">
+              <span class="skill-cat-title" data-i18n="sk_cat_6">Développement, BI &amp; Cloud</span>
+              <div class="skill-chips">
+                <span class="skill-chip">FastAPI</span>
+                <span class="skill-chip">Django</span>
+                <span class="skill-chip">React.js</span>
+                <span class="skill-chip">Streamlit</span>
+                <span class="skill-chip">Power BI</span>
+                <span class="skill-chip">DAX</span>
+                <span class="skill-chip">Docker</span>
+                <span class="skill-chip">Git / GitHub</span>
+                <span class="skill-chip">Linux</span>
+                <span class="skill-chip">Azure</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 3. SELECTED WORK SECTION (2-Column Split with Center Corridor for your face!) -->
+      <!-- 3. PROJETS RÉALISÉS -->
       <section id="projects" class="full-section">
         <div class="section-title-row">
           <div class="section-badge">
@@ -337,10 +348,10 @@
               <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
               <line x1="9" y1="3" x2="9" y2="21"/>
             </svg>
-            Featured Projects
+            <span data-i18n="projects_badge">Projets Sélectionnés</span>
           </div>
           <a href="https://github.com/ismailajjal" target="_blank" class="section-link">
-            View GitHub Profile
+            <span data-i18n="projects_github">Voir mon profil GitHub</span>
             <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
               <line x1="5" y1="12" x2="19" y2="12"/>
               <polyline points="12 5 19 12 12 19"/>
@@ -349,17 +360,17 @@
         </div>
 
         <div class="projects-split-grid">
-          <!-- Project 1 -->
+          <!-- Projet 1 : Plateforme Juridique -->
           <div class="glass-card project-card">
             <div class="project-header-top">
               <span class="project-category-pill">
-                <span class="status-dot"></span> NLP &amp; RAG
+                <span class="status-dot"></span> NLP / TALN &amp; RAG
               </span>
-              <span class="project-metric-pill">F1 Macro: 95.32%</span>
+              <span class="project-metric-pill" data-i18n="p1_metric">F1 Macro : 95,32%</span>
             </div>
             <div class="project-body">
-              <h3 class="project-title">Arabic Legal Intelligence Platform</h3>
-              <p class="project-desc">End-to-end text mining on 730 Moroccan Court of Cassation rulings: TF-IDF search, Chi-Square classification, BIO NER (<strong>95.32% Macro F1</strong>), and sourced RAG assistant.</p>
+              <h3 class="project-title" data-i18n="p1_title">Plateforme intelligente de recherche et d'analyse juridique</h3>
+              <p class="project-desc" data-i18n="p1_desc">Recherche et classification sur un corpus de 730 arrêts de la Cour de Cassation marocaine (TF-IDF, annotation BIO NER à <strong>95,32% F1 Macro</strong>) et assistant RAG hybride générant des réponses sourcées.</p>
               <div class="project-footer">
                 <div class="project-tags">
                   <span class="tag">Python</span>
@@ -368,7 +379,7 @@
                   <span class="tag">NLTK</span>
                   <span class="tag">RAG</span>
                 </div>
-                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub Repo">
+                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <line x1="5" y1="12" x2="19" y2="12"/>
                     <polyline points="12 5 19 12 12 19"/>
@@ -378,26 +389,26 @@
             </div>
           </div>
 
-          <!-- Project 2 -->
+          <!-- Projet 2 : Prédiction du marché de l'or -->
           <div class="glass-card project-card">
             <div class="project-header-top">
               <span class="project-category-pill">
-                <span class="status-dot"></span> Big Data &amp; DL
+                <span class="status-dot"></span> Big Data &amp; Deep Learning
               </span>
-              <span class="project-metric-pill">LSTM R²: 0.9984</span>
+              <span class="project-metric-pill" data-i18n="p2_metric">LSTM R² : 0,9984</span>
             </div>
             <div class="project-body">
-              <h3 class="project-title">Gold Market Forecasting (Lambda)</h3>
-              <p class="project-desc">Financial pipeline built with Spark, Delta Lake, AWS S3 &amp; Airflow. Evaluated LSTM, GRU &amp; Transformer architectures, reaching an <strong>R² of 0.9984</strong> in Power BI.</p>
+              <h3 class="project-title" data-i18n="p2_title">Prédiction du marché de l'or par Deep Learning</h3>
+              <p class="project-desc" data-i18n="p2_desc">Pipeline Batch de traitement de données financières avec Databricks, Spark, Delta Lake et AWS S3 orchestré par Airflow. Comparaison LSTM, GRU &amp; Transformer atteignant un <strong>R² de 0,9984</strong> sous Power BI.</p>
               <div class="project-footer">
                 <div class="project-tags">
                   <span class="tag">Spark</span>
                   <span class="tag">Delta Lake</span>
                   <span class="tag">Airflow</span>
-                  <span class="tag">PyTorch</span>
+                  <span class="tag">TensorFlow</span>
                   <span class="tag">Power BI</span>
                 </div>
-                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub Repo">
+                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <line x1="5" y1="12" x2="19" y2="12"/>
                     <polyline points="12 5 19 12 12 19"/>
@@ -407,26 +418,82 @@
             </div>
           </div>
 
-          <!-- Project 3 -->
+          <!-- Projet 3 : Assistant Documentaire Intelligent -->
           <div class="glass-card project-card">
             <div class="project-header-top">
               <span class="project-category-pill">
-                <span class="status-dot"></span> BI &amp; ETL
+                <span class="status-dot"></span> IA Générative &amp; RAG
               </span>
-              <span class="project-metric-pill">Star Schema OLAP</span>
+              <span class="project-metric-pill" data-i18n="p3_metric">LLM Locaux Ollama</span>
             </div>
             <div class="project-body">
-              <h3 class="project-title">End-to-End Sales Data Warehouse</h3>
-              <p class="project-desc">Automated ETL pipelines with SSIS into a dimensional star-schema Data Warehouse, OLAP cube modeling with SSAS, and interactive DAX executive dashboards.</p>
+              <h3 class="project-title" data-i18n="p3_title">Assistant intelligent pour l'interrogation de documents</h3>
+              <p class="project-desc" data-i18n="p3_desc">Assistant conversationnel inspiré de NotebookLM conçu avec LangChain et ChromaDB, intégrant des LLM locaux via Ollama pour générer des réponses sourcées sur interface Streamlit.</p>
               <div class="project-footer">
                 <div class="project-tags">
-                  <span class="tag">SQL Server</span>
+                  <span class="tag">LangChain</span>
+                  <span class="tag">ChromaDB</span>
+                  <span class="tag">Ollama</span>
+                  <span class="tag">Streamlit</span>
+                </div>
+                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projet 4 : Détection de Phishing -->
+          <div class="glass-card project-card">
+            <div class="project-header-top">
+              <span class="project-category-pill">
+                <span class="status-dot"></span> Cybersécurité &amp; ML
+              </span>
+              <span class="project-metric-pill" data-i18n="p5_metric">Accuracy : 97,4%</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title" data-i18n="p5_title">Détection de Phishing par Machine Learning</h3>
+              <p class="project-desc" data-i18n="p5_desc">Traitement d'un dataset équilibré de 11 430 URLs et extraction de 87 caractéristiques structurelles. Benchmark de 8 modèles de classification où XGBoost atteint <strong>97,4% d'Accuracy</strong> et 97,35% de Recall.</p>
+              <div class="project-footer">
+                <div class="project-tags">
+                  <span class="tag">Python</span>
+                  <span class="tag">XGBoost</span>
+                  <span class="tag">Scikit-learn</span>
+                  <span class="tag">Pandas</span>
+                </div>
+                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                    <polyline points="12 5 19 12 12 19"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Projet 5 : Data Warehouse Ventes -->
+          <div class="glass-card project-card">
+            <div class="project-header-top">
+              <span class="project-category-pill">
+                <span class="status-dot"></span> BI &amp; Data Warehouse
+              </span>
+              <span class="project-metric-pill" data-i18n="p6_metric">OLAP · DAX / MDX</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title" data-i18n="p6_title">Data Warehouse Ventes (BI End-to-End)</h3>
+              <p class="project-desc" data-i18n="p6_desc">Mise en place d'un processus ETL complet entre les bases de données sources et un Data Warehouse sous SSIS, modélisation OLAP en schéma en étoile avec SSAS et création d'un tableau de bord interactif Power BI (DAX / MDX).</p>
+              <div class="project-footer">
+                <div class="project-tags">
                   <span class="tag">SSIS</span>
                   <span class="tag">SSAS</span>
+                  <span class="tag">SQL Server</span>
                   <span class="tag">Power BI</span>
-                  <span class="tag">DAX</span>
+                  <span class="tag">DAX / MDX</span>
                 </div>
-                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub Repo">
+                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <line x1="5" y1="12" x2="19" y2="12"/>
                     <polyline points="12 5 19 12 12 19"/>
@@ -436,80 +503,28 @@
             </div>
           </div>
 
-          <!-- Project 4 -->
+          <!-- Projet 6 : Compétitions ML -->
           <div class="glass-card project-card">
             <div class="project-header-top">
               <span class="project-category-pill">
-                <span class="status-dot"></span> IoT &amp; Edge AI
+                <span class="status-dot"></span> Kaggle &amp; Codabench
               </span>
-              <span class="project-metric-pill">ESP32-Cam Real-Time</span>
+              <span class="project-metric-pill" data-i18n="p4_metric">Compétitions ML</span>
             </div>
             <div class="project-body">
-              <h3 class="project-title">Early Fire Detection (Edge AI)</h3>
-              <p class="project-desc">Quantized Deep Learning model deployed directly on an ESP32-Cam microcontroller fused with gas/air sensors for low-latency cloud alerts on ThingSpeak.</p>
+              <h3 class="project-title" data-i18n="p4_title">Compétitions Machine Learning</h3>
+              <ul class="project-bullets" data-i18n="p4_bullets">
+                <li><strong>OTTO — Recommender System (Kaggle) :</strong> modèle Transformer causal multitâche (clic, panier, commande) atteignant un <strong>Recall@20 de 0,48935</strong> (score officiel Kaggle : 0,48905).</li>
+                <li><strong>MM CTR — Click-Through Rate Prediction (Codabench) :</strong> architecture hybride combinant Transformer avec Target Attention, CNN et MLP avec SENet atteignant un <strong>ROC-AUC de 0,8933</strong>.</li>
+              </ul>
               <div class="project-footer">
                 <div class="project-tags">
-                  <span class="tag">Edge Impulse</span>
-                  <span class="tag">Deep Learning</span>
-                  <span class="tag">ESP32-Cam</span>
-                  <span class="tag">ThingSpeak</span>
+                  <span class="tag">PyTorch</span>
+                  <span class="tag">Transformers</span>
+                  <span class="tag">CNN / SENet</span>
+                  <span class="tag">Feature Eng.</span>
                 </div>
-                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub Repo">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <line x1="5" y1="12" x2="19" y2="12"/>
-                    <polyline points="12 5 19 12 12 19"/>
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 5 -->
-          <div class="glass-card project-card">
-            <div class="project-header-top">
-              <span class="project-category-pill">
-                <span class="status-dot"></span> Kaggle RecSys
-              </span>
-              <span class="project-metric-pill">Collaborative Filtering</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">OTTO – Multi-Objective Recommender</h3>
-              <p class="project-desc">Large-scale e-commerce session recommendation engine built on massive transactional logs using collaborative filtering and gradient-boosted ranking.</p>
-              <div class="project-footer">
-                <div class="project-tags">
-                  <span class="tag">Python</span>
-                  <span class="tag">Pandas</span>
-                  <span class="tag">LightGBM</span>
-                  <span class="tag">RecSys</span>
-                </div>
-                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub Repo">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <line x1="5" y1="12" x2="19" y2="12"/>
-                    <polyline points="12 5 19 12 12 19"/>
-                  </svg>
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 6 -->
-          <div class="glass-card project-card">
-            <div class="project-header-top">
-              <span class="project-category-pill">
-                <span class="status-dot"></span> Graph Big Data
-              </span>
-              <span class="project-metric-pill">Neo4j Spatial</span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-title">Spatial Hotel Geolocation Engine</h3>
-              <p class="project-desc">Real-time spatial querying application leveraging Neo4j Spatial and OpenStreetMap graphs to compute nearest-neighbor hospitality recommendations.</p>
-              <div class="project-footer">
-                <div class="project-tags">
-                  <span class="tag">Neo4j Spatial</span>
-                  <span class="tag">OpenStreetMap</span>
-                  <span class="tag">Python</span>
-                </div>
-                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub Repo">
+                <a href="https://github.com/ismailajjal" target="_blank" class="project-btn" aria-label="GitHub">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <line x1="5" y1="12" x2="19" y2="12"/>
                     <polyline points="12 5 19 12 12 19"/>
@@ -521,270 +536,187 @@
         </div>
       </section>
 
-      <!-- 4. EXPERIENCE, EDUCATION & PUBLICATION (Split Frame Layout) -->
+      <!-- 4. FORMATION & EXPÉRIENCE SÉPARÉES -->
       <section id="background" class="split-frame-section">
-        <!-- Experience & Education Card (Left) -->
-        <div class="glass-card testimonial-card">
+        <!-- Carte Formation (Gauche) -->
+        <div class="glass-card education-card">
+          <div class="section-badge">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+              <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+            </svg>
+            <span data-i18n="edu_badge">Formation</span>
+          </div>
+
+          <div class="timeline-list">
+            <div class="timeline-item">
+              <span class="timeline-date" data-i18n="t1_date">2025 – Présent</span>
+              <h4 class="timeline-title" data-i18n="t1_title">Master — Machine Learning Avancé et Application</h4>
+              <p class="timeline-sub" data-i18n="t1_sub">Faculté des Sciences Dhar El Mahraz (FSDM), Fès</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date">2024 – 2025</span>
+              <h4 class="timeline-title" data-i18n="t3_title">Licence — Ingénierie de Données et Développement Logiciel</h4>
+              <p class="timeline-sub" data-i18n="t3_sub">Faculté des Sciences et Techniques (FSTH), Al Hoceima</p>
+            </div>
+
+            <div class="timeline-item">
+              <span class="timeline-date">2022 – 2024</span>
+              <h4 class="timeline-title" data-i18n="t4_title">DEUST — Mathématiques, Informatique et Physique (MIP)</h4>
+              <p class="timeline-sub" data-i18n="t4_sub">Faculté des Sciences et Techniques (FSTH), Al Hoceima</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Espace Central Transparent -->
+        <div class="portrait-window" aria-hidden="true"></div>
+
+        <!-- Carte Expérience Professionnelle (Droite) -->
+        <div class="glass-card experience-card">
           <div class="section-badge">
             <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
               <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
             </svg>
-            Experience &amp; Education
+            <span data-i18n="exp_badge">Expérience Professionnelle</span>
           </div>
 
           <div class="timeline-list">
             <div class="timeline-item">
-              <span class="timeline-date">2025 – Present</span>
-              <h4 class="timeline-title">Master — Machine Learning Avancé et Application</h4>
-              <p class="timeline-sub">Faculté des Sciences Dhar El Mahraz (FSDM), Fès</p>
-            </div>
-
-            <div class="timeline-item">
-              <span class="timeline-date">June – Sept 2025 • Internship</span>
-              <h4 class="timeline-title">Data Collection &amp; Analysis Agent</h4>
-              <p class="timeline-sub">ADIL Maritime Logistics (Armas Trasmediterranea) — Automated maritime traffic KPIs using Python &amp; Power BI during Operation Marhaba.</p>
-            </div>
-
-            <div class="timeline-item">
-              <span class="timeline-date">2024 – 2025</span>
-              <h4 class="timeline-title">Licence — Ingénierie de Données et Développement Logiciel</h4>
-              <p class="timeline-sub">Faculté des Sciences et Techniques (FSTH), Al Hoceima</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Center Window Spacer -->
-        <div class="portrait-window" aria-hidden="true"></div>
-
-        <!-- Publication & Key Metrics Card (Right) -->
-        <div class="glass-card numbers-card">
-          <div class="section-badge">
-            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
-              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
-            </svg>
-            Publication &amp; Highlights
-          </div>
-
-          <div class="publication-box">
-            <span class="pub-tag">Dev.to Technical Article</span>
-            <h4>"Run Claude Code with a Local Ollama Model — A Practical Guide"</h4>
-            <p>Practical guide helping developers configure local open-source LLMs for agentic coding workflows.</p>
-            <a href="https://dev.to/ismailajjal/run-claude-code-with-a-local-ollama-model-a-practical-guide-8bp" target="_blank" class="section-link">
-              Read Article on Dev.to
-              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                <line x1="7" y1="17" x2="17" y2="7"/>
-                <polyline points="7 7 17 7 17 17"/>
-              </svg>
-            </a>
-          </div>
-
-          <div class="numbers-grid">
-            <div class="number-box">
-              <span class="stat-number">0.9984</span>
-              <span class="stat-label">Gold LSTM R² Score</span>
-            </div>
-            <div class="number-box">
-              <span class="stat-number">95.3%</span>
-              <span class="stat-label">Arabic NER F1-Score</span>
+              <span class="timeline-date" data-i18n="t2_date">Juin – Sept. 2025 • Stage</span>
+              <h4 class="timeline-title" data-i18n="t2_title">Agent de Collecte et Analyse de Données</h4>
+              <p class="timeline-sub" data-i18n="t2_company">ADIL Logistique Maritime (sous-traitant Armas Trasmediterranea), Port d'Al Hoceima</p>
+              <ul class="exp-bullets" data-i18n="t2_bullets">
+                <li>Collecte, structuration et préparation des données de trafic maritime (passagers, véhicules et remorques).</li>
+                <li>Analyse des données avec Excel et Python et création de tableaux de bord Power BI pour le suivi des KPI.</li>
+              </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- 5. MY DATA & AI PIPELINE SECTION -->
-      <section id="process" class="full-section">
-        <div class="glass-card process-container-card">
-          <div class="section-badge">
-            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-              <polyline points="14 2 14 8 20 8"/>
-              <line x1="16" y1="13" x2="8" y2="13"/>
-              <line x1="16" y1="17" x2="8" y2="17"/>
-            </svg>
-            My Data &amp; AI Workflow
-          </div>
-
-          <div class="process-steps-track">
-            <div class="process-step">
-              <div class="step-icon-circle">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <ellipse cx="12" cy="5" rx="9" ry="3"/>
-                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
-                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
-                </svg>
-              </div>
-              <div class="step-num">01</div>
-              <h4 class="step-title">Ingest</h4>
-              <p class="step-desc">Raw data collection via ETL &amp; APIs.</p>
-            </div>
-
-            <div class="process-connector"></div>
-
-            <div class="process-step">
-              <div class="step-icon-circle">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="11" cy="11" r="8"/>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"/>
-                </svg>
-              </div>
-              <div class="step-num">02</div>
-              <h4 class="step-title">Clean &amp; EDA</h4>
-              <p class="step-desc">Preprocessing &amp; feature engineering.</p>
-            </div>
-
-            <div class="process-connector"></div>
-
-            <div class="process-step">
-              <div class="step-icon-circle">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/>
-                  <path d="M16 14a4 4 0 0 1 4 4v2H4v-2a4 4 0 0 1 4-4h8z"/>
-                </svg>
-              </div>
-              <div class="step-num">03</div>
-              <h4 class="step-title">Model</h4>
-              <p class="step-desc">Deep Learning, NLP &amp; ML training.</p>
-            </div>
-
-            <div class="process-connector"></div>
-
-            <div class="process-step">
-              <div class="step-icon-circle">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
-                </svg>
-              </div>
-              <div class="step-num">04</div>
-              <h4 class="step-title">Evaluate</h4>
-              <p class="step-desc">Validation via F1, R², AUC &amp; RMSE.</p>
-            </div>
-
-            <div class="process-connector"></div>
-
-            <div class="process-step">
-              <div class="step-icon-circle">
-                <span class="step-code-icon">&lt;/&gt;</span>
-              </div>
-              <div class="step-num">05</div>
-              <h4 class="step-title">Deploy</h4>
-              <p class="step-desc">Serving models with FastAPI &amp; Docker.</p>
-            </div>
-
-            <div class="process-connector"></div>
-
-            <div class="process-step">
-              <div class="step-icon-circle">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <line x1="18" y1="20" x2="18" y2="10"/>
-                  <line x1="12" y1="20" x2="12" y2="4"/>
-                  <line x1="6" y1="20" x2="6" y2="14"/>
-                </svg>
-              </div>
-              <div class="step-num">06</div>
-              <h4 class="step-title">Visualize</h4>
-              <p class="step-desc">Executive KPI dashboards in Power BI.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- 6. CONTACT SECTION (Split Frame Layout: Keeps your face visible down to the bottom!) -->
+      <!-- 5. CONTRIBUTION & CONTACT -->
       <section id="contact" class="split-frame-section">
-        <!-- Contact Info (Left) -->
-        <div class="glass-card contact-left-card">
-          <div class="section-badge contact-badge">
-            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <line x1="22" y1="2" x2="11" y2="13"/>
-              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
-            </svg>
-            Let's Build Something Great
+        <!-- Colonne Gauche : Contribution + Coordonnées -->
+        <div class="left-stack">
+          <div class="glass-card contribution-card">
+            <div class="section-badge">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+              </svg>
+              <span data-i18n="pub_badge">Contribution &amp; Veille Technologique</span>
+            </div>
+
+            <div class="publication-box">
+              <span class="pub-tag" data-i18n="pub_tag">Article Technique Dev.to</span>
+              <h4>"Run Claude Code with a Local Ollama Model — A Practical Guide"</h4>
+              <p data-i18n="pub_desc">Guide pratique sur l'utilisation de Claude Code avec un modèle de langage local open-source via Ollama.</p>
+              <a href="https://dev.to/ismailajjal/run-claude-code-with-a-local-ollama-model-a-practical-guide-8bp" target="_blank" class="section-link">
+                <span data-i18n="pub_link">Lire l'article sur Dev.to</span>
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </a>
+            </div>
           </div>
 
-          <p class="contact-desc">
-            Looking for a motivated <strong>Data Science / AI / Data Engineering PFE Intern starting February 2027</strong>? Feel free to reach out!
-          </p>
-
-          <div class="contact-details-list">
-            <div class="contact-detail-item">
-              <div class="detail-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                  <polyline points="22,6 12,13 2,6"/>
-                </svg>
-              </div>
-              <div>
-                <span class="detail-label">Email</span>
-                <a href="mailto:ismailajjal2004@gmail.com" class="detail-val">ismailajjal2004@gmail.com</a>
-              </div>
+          <div class="glass-card contact-left-card">
+            <div class="section-badge contact-badge">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"/>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+              <span data-i18n="contact_badge">Collaborons Ensemble</span>
             </div>
 
-            <div class="contact-detail-item">
-              <div class="detail-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                </svg>
-              </div>
-              <div>
-                <span class="detail-label">Phone</span>
-                <a href="tel:+212673526769" class="detail-val">+212 6 73 52 67 69</a>
-              </div>
-            </div>
+            <p class="contact-desc" data-i18n="contact_desc">
+              Vous recherchez un stagiaire <strong>PFE à partir de février 2027</strong> en Intelligence Artificielle, Data Science ou Data Engineering ? N'hésitez pas à me contacter !
+            </p>
 
-            <div class="contact-detail-item">
-              <div class="detail-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                  <circle cx="12" cy="10" r="3"/>
-                </svg>
+            <div class="contact-details-list">
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="detail-label" data-i18n="c_email_lbl">E-mail</span>
+                  <a href="mailto:ismailajjal@usmba.ac.ma" class="detail-val">ismailajjal@usmba.ac.ma</a>
+                </div>
               </div>
-              <div>
-                <span class="detail-label">Location</span>
-                <span class="detail-val">Fès / Al Hoceima, Morocco</span>
-              </div>
-            </div>
 
-            <div class="contact-detail-item">
-              <div class="detail-icon">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="12" cy="12" r="10"/>
-                  <circle cx="12" cy="12" r="3"/>
-                </svg>
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="detail-label" data-i18n="c_phone_lbl">Téléphone</span>
+                  <a href="tel:+212673526769" class="detail-val">+212 6 73 52 67 69</a>
+                </div>
               </div>
-              <div>
-                <span class="detail-label">Availability</span>
-                <span class="detail-val availability-val">
-                  <span class="status-dot"></span>
-                  PFE Internship — Feb 2027
-                </span>
+
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="detail-label" data-i18n="c_loc_lbl">Localisation</span>
+                  <span class="detail-val" data-i18n="c_loc_val">Al Hoceima / Fès, Maroc (Mobile)</span>
+                </div>
+              </div>
+
+              <div class="contact-detail-item">
+                <div class="detail-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="detail-label" data-i18n="c_avail_lbl">Disponibilité</span>
+                  <span class="detail-val availability-val">
+                    <span class="status-dot"></span>
+                    <span data-i18n="c_avail_val">Stage PFE — Février 2027</span>
+                  </span>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Center Window Spacer -->
+        <!-- Espace Central Transparent -->
         <div class="portrait-window" aria-hidden="true"></div>
 
-        <!-- Contact Form (Right) -->
+        <!-- Formulaire de Contact (Droite) -->
         <div class="glass-card contact-right-card">
-          <form class="contact-form" id="contact-form" action="https://formsubmit.co/ismailajjal2004@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="New Portfolio Contact — Ismail Ajjal">
+          <form class="contact-form" id="contact-form" action="https://formsubmit.co/ismailajjal@usmba.ac.ma" method="POST">
+            <input type="hidden" name="_subject" value="Nouveau message Portfolio — Ismail Ajjal">
+            <input type="hidden" name="_next" value="https://ismailajjal.github.io/#contact">
             <div class="form-group">
-              <input type="text" name="name" id="name" class="form-input" placeholder="Your Name" required>
+              <input type="text" name="name" id="name" class="form-input" data-i18n-placeholder="form_name" placeholder="Votre nom" required>
             </div>
             <div class="form-group">
-              <input type="email" name="email" id="email" class="form-input" placeholder="Your Email" required>
+              <input type="email" name="email" id="email" class="form-input" data-i18n-placeholder="form_email" placeholder="Votre e-mail" required>
             </div>
             <div class="form-group">
-              <input type="text" name="subject" id="subject" class="form-input" placeholder="Subject (e.g. PFE Internship)" required>
+              <input type="text" name="subject" id="subject" class="form-input" data-i18n-placeholder="form_subject" placeholder="Objet (ex. Opportunité de stage PFE)" required>
             </div>
             <div class="form-group">
-              <textarea name="message" id="message" class="form-input form-textarea" placeholder="Your Message..." rows="4" required></textarea>
+              <textarea name="message" id="message" class="form-input form-textarea" data-i18n-placeholder="form_message" placeholder="Votre message..." rows="6" required></textarea>
             </div>
 
             <button type="submit" class="btn btn-primary submit-btn">
-              Send Message
+              <span data-i18n="form_submit">Envoyer le message</span>
               <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <line x1="22" y1="2" x2="11" y2="13"/>
                 <polygon points="22 2 15 22 11 13 2 9 22 2"/>
@@ -796,7 +728,7 @@
 
     </main>
 
-    <!-- Footer -->
+    <!-- Pied de page -->
     <footer class="footer">
       <div class="footer-container">
         <div class="footer-left">
@@ -804,17 +736,17 @@
             <span class="brand-badge">IA</span>
             <span class="brand-name">Ismail Ajjal</span>
           </div>
-          <p class="copyright">© 2026 Ismail Ajjal. All rights reserved.</p>
+          <p class="copyright" data-i18n="footer_copy">© 2026 Ismail Ajjal. Tous droits réservés.</p>
         </div>
 
         <div class="footer-nav">
-          <a href="#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          <a href="#home" data-i18n="nav_home">Accueil</a>
+          <a href="#about" data-i18n="nav_about">À propos</a>
+          <a href="#projects" data-i18n="nav_projects">Projets</a>
+          <a href="#contact" data-i18n="nav_contact">Contact</a>
         </div>
 
-        <a href="#home" class="scroll-top-btn" aria-label="Back to top">
+        <a href="#home" class="scroll-top-btn" aria-label="Top">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
             <line x1="12" y1="19" x2="12" y2="5"/>
             <polyline points="5 12 12 5 19 12"/>
